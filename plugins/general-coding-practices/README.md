@@ -24,11 +24,11 @@ skill 委派给随包提供的 Claude agent 时，父 agent 必须等待所需�
 
 ## 代码设计指引
 
-[代码设计规则](skills/code-design-rules/SKILL.md) 说明何时用顶层函数、何时用类封装字段，以及如何由对象管理资源并决定何时接受请求。设计异步接口时，先确定[谁负责终止任务](skills/code-design-rules/SKILL.md#任务管理与并发)。
+[代码设计规则](skills/code-design-rules/SKILL.md) 说明何时用顶层函数、何时用类封装字段，以及如何由对象管理资源并决定何时接受请求。设计异步接口时，先确定[谁负责终止任务](skills/code-design-rules/SKILL.md#任务归属与结构化并发)。
 
 优先通过平台原生机制管理资源。需要从同步回调触发异步收尾时，各平台的资源读取示例展示了如何[分开发起关闭与等待完成](skills/code-design-rules/SKILL.md#发起关闭与等待完成)。按项目查阅对应的示例、状态类型、文档规范和验证实践。
 
-[Kotlin / Android](skills/code-design-rules/references/kotlin.md#按任务归属设计协程接口) · [Swift](skills/code-design-rules/references/swift.md#按任务归属设计异步接口) · [TypeScript / JavaScript](skills/code-design-rules/references/typescript-javascript.md#按任务归属设计异步接口) · [Python / asyncio](skills/code-design-rules/references/python.md#按任务归属设计异步接口) · [Rust / Tokio](skills/code-design-rules/references/rust.md#按任务归属设计异步接口) · [C# / .NET](skills/code-design-rules/references/csharp.md#按任务归属设计异步接口)
+[Kotlin / Android](skills/code-design-rules/references/kotlin.md#任务归属与取消) · [Swift](skills/code-design-rules/references/swift.md#任务归属与取消) · [TypeScript / JavaScript](skills/code-design-rules/references/typescript-javascript.md#任务归属与取消) · [Python / asyncio](skills/code-design-rules/references/python.md#任务归属与取消) · [Rust / Tokio](skills/code-design-rules/references/rust.md#任务归属与取消) · [C# / .NET](skills/code-design-rules/references/csharp.md#任务归属与取消)
 
 此插件取代 `kotlin-coding-practices` 及其 `kotlin-project-rules` skill。更新插件市场后，安装或更新 `general-coding-practices`，并通过客户端插件管理器移除已停用的 Kotlin 插件。显式 skill 引用改为 `code-design-rules`。Kotlin 协程、密封状态和 KDoc 指引保留在 Kotlin 参考中。安装同步后的更新后，开启新的 Codex 对话。
 
