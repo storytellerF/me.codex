@@ -1,6 +1,6 @@
 {
   "name": "android-device-lock",
-  "version": "0.5.4-20261221002057",
+  "version": "0.5.5-20261223221429",
   "description": "\u8de8\u9879\u76ee\u3001\u8de8\u6d4b\u8bd5\u6846\u67b6\u7684 Android adb \u8bbe\u5907\u9501\uff0c\u72ec\u7acb\u4e8e\u76ee\u6807\u9879\u76ee\u8fd0\u884c\u3002",
   "author": {
     "name": "Local Android Practices"
