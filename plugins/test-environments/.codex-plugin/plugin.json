@@ -1,6 +1,6 @@
 {
   "name": "test-environments",
-  "version": "0.1.0-20261227120442",
+  "version": "0.2.0-20261227174750",
   "description": "\u51c6\u5907 Android \u6a21\u62df\u5668\u3001\u7ba1\u7406\u5171\u4eab\u8bbe\u5907\u79df\u7ea6\uff0c\u5728 QEMU \u5ba2\u6237\u673a\u6216 Docker \u73af\u5883\u8fd0\u884c\u6d4b\u8bd5\u3002",
   "author": {
     "name": "me contributors"
