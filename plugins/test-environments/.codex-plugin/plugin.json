@@ -1,0 +1,59 @@
+{
+  "name": "test-environments",
+  "version": "0.1.0-20261227120442",
+  "description": "\u51c6\u5907 Android \u6a21\u62df\u5668\u3001\u7ba1\u7406\u5171\u4eab\u8bbe\u5907\u79df\u7ea6\uff0c\u5728 QEMU \u5ba2\u6237\u673a\u6216 Docker \u73af\u5883\u8fd0\u884c\u6d4b\u8bd5\u3002",
+  "author": {
+    "name": "me contributors"
+  },
+  "homepage": "https://github.com/storytellerF/me",
+  "repository": "https://github.com/storytellerF/me",
+  "license": "UNLICENSED",
+  "keywords": [
+    "adb",
+    "alpine",
+    "android",
+    "appium",
+    "avd",
+    "docker",
+    "e2e",
+    "emulator",
+    "kvm",
+    "linux",
+    "lock",
+    "macos",
+    "profile",
+    "qemu",
+    "tcg",
+    "testing",
+    "ubuntu",
+    "unattended",
+    "vm",
+    "whpx",
+    "windows"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "\u6d4b\u8bd5\u73af\u5883",
+    "shortDescription": "\u51c6\u5907\u6d4b\u8bd5\u73af\u5883\u5e76\u7ba1\u7406\u5171\u4eab\u8bbe\u5907\u3002",
+    "longDescription": "\u51c6\u5907 Android \u6a21\u62df\u5668\u3001\u7ba1\u7406\u5171\u4eab\u8bbe\u5907\u79df\u7ea6\uff0c\u5728 QEMU \u5ba2\u6237\u673a\u6216 Docker \u73af\u5883\u8fd0\u884c\u6d4b\u8bd5\u3002",
+    "developerName": "me contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Android",
+      "Code Generation",
+      "Interactive",
+      "Testing",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/storytellerF/me",
+    "privacyPolicyURL": "https://github.com/storytellerF/me",
+    "termsOfServiceURL": "https://github.com/storytellerF/me",
+    "defaultPrompt": [
+      "\u51c6\u5907 Android SDK \u5e76\u542f\u52a8\u6a21\u62df\u5668\u3002",
+      "\u67e5\u770b\u5171\u4eab Android \u8bbe\u5907\u7684\u79df\u7ea6\u3002",
+      "\u4e3a\u684c\u9762\u6216 Docker \u96c6\u6210\u6d4b\u8bd5\u51c6\u5907\u73af\u5883\u3002"
+    ],
+    "brandColor": "#3B82F6"
+  },
+  "mcpServers": "./.mcp.json"
+}
